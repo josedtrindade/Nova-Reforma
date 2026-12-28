@@ -37,14 +37,37 @@
 #player a{display:inline-block;padding:16px;color:#ffdc98;font:600 15px Arial,sans-serif}
 @media(min-width:801px) and (max-width:1000px){#videos article h3{min-height:2.8em}}
 @media(max-width:520px){nav{gap:14px;font-size:12px}.grid h4{font-size:21px}}
+#cursos{border-top:1px solid #c9c6b8}
+#catalogo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,54px)}
+#catalogo article{display:flex;flex-direction:column;align-items:flex-start}
+#catalogo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:7px}
+#catalogo h3{margin:23px 0 13px;font-size:clamp(28px,2.65vw,37px);text-wrap:balance}
+#catalogo p{font-size:18px;max-width:52ch}
+#catalogo .btn{margin-top:auto;color:#102e43;background:#e6bd71}
+#catalogo .btn span{color:inherit}
+#catalogo .btn:is(:hover,:focus-visible){background:#f6d798}
+@media(max-width:1000px){nav{gap:16px;flex-wrap:wrap}}
+@media(max-width:720px){#catalogo{grid-template-columns:1fr;gap:42px}#catalogo h3{margin-top:16px}nav{gap:12px 16px;justify-content:flex-start}}
 </style></head>
 <body id="inicio"><header><a class="brand" href="#inicio"><svg width="47" height="50" viewBox="0 0 48 50" aria-hidden="true" fill="none" stroke="#996b2e" stroke-width="2"><path d="M5 34V23a19 19 0 0 1 38 0v11M24 12v23M16 21h16"/><path stroke="#102e43" d="M2 32q14 0 22 7 8-7 22-7M2 39q14 0 22 7 8-7 22-7"/></svg><span>Nova Reforma<small>Protestante</small></span></a>
-<nav><a href="#manifesto">Manifesto</a><a href="#leituras">Artigos</a><a href="#videos">Vídeos</a><a href="#autor">José Domingos</a></nav></header>
+<nav><a href="#manifesto">Manifesto</a><a href="#cursos">Cursos</a><a href="#leituras">Artigos</a><a href="#videos">Vídeos</a><a href="#autor">José Domingos</a></nav></header>
 <main><section class="hero"><div><div class="eyebrow">Fé cristã e vida cotidiana</div>
 <h1>O Reino de Deus<br><em>aqui e agora.</em></h1>
 <p>O que muda quando o medo deixa de guiar nossas escolhas? José Domingos aproxima a Bíblia, a neurociência e o desenvolvimento pessoal para explorar essa pergunta.</p>
 <div class="actions"><a class="btn" href="#manifesto">Ler o manifesto <span>↓</span></a><a class="link" href="#leituras">Explorar artigos</a></div></div>
 <img src="jordao.webp" alt="O sol nasce entre montanhas, iluminando o rio e uma cruz na colina."></section>
+<section id="cursos" aria-labelledby="titulo-cursos">
+<div class="eyebrow">José Domingos na Udemy</div>
+<h2 id="titulo-cursos">Nossos cursos</h2>
+<template id="curso"><article>
+<img width="480" height="270" loading="lazy" alt="">
+<h3></h3><p></p>
+<a class="btn" target="_blank" rel="noopener">Conheça o curso <span aria-hidden="true">↗</span></a>
+</article></template>
+<div id="catalogo"><a href="https://www.udemy.com/course/teologia-no-desenvolvimento-pessoal/?referralCode=5D74743DC37D57CAAC90">Teologia no Desenvolvimento Pessoal ↗</a>
+<a href="https://www.udemy.com/course/estoicismo-na-pratica-para-pessoas-comuns/?referralCode=4CACB3A151F3AD034CE1">Estoicismo na Prática para Pessoas Comuns ↗</a></div>
+<script src="cursos.js"></script>
+</section>
 <div class="dark"><section id="leituras"><div class="label">Artigos</div><h2>Nosso ecossistema de blogs</h2>
 <p class="intro">Três espaços de conhecimento, uma mesma busca pela transformação humana. Explore nossos conteúdos sobre fé, filosofia, espiritualidade e desenvolvimento pessoal.</p>
 <div class="grid">
