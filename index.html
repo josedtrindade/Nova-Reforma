@@ -48,9 +48,23 @@
 #catalogo .btn:is(:hover,:focus-visible){background:#f6d798}
 @media(max-width:1000px){nav{gap:16px;flex-wrap:wrap}}
 @media(max-width:720px){#catalogo{grid-template-columns:1fr;gap:42px}#catalogo h3{margin-top:16px}nav{gap:12px 16px;justify-content:flex-start}}
+#livros{border-top:1px solid #c9c6b8}
+#livros h2{margin-bottom:18px}
+.obras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 2.6%;margin-top:40px}
+.obras article{display:flex;flex-direction:column;align-items:center;text-align:center}
+.obras img{width:100%;height:230px;object-fit:contain;filter:drop-shadow(2px 6px 6px #102e432b)}
+.obras h3{font-size:clamp(23px,1.9vw,27px);margin:24px 0 12px;text-wrap:balance}
+.obras p{font-size:17px;max-width:34ch}
+.obras .btn{margin-top:auto;color:#102e43;background:#e6bd71}
+.obras .btn span{color:inherit}
+.obras .btn:is(:hover,:focus-visible){background:#f6d798}
+.autor-amazon{text-align:center;margin-top:42px}
+.autor-amazon .btn{font-size:16px;line-height:1.4}
+@media(max-width:960px){.obras{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.obras{grid-template-columns:1fr}}
 </style></head>
 <body id="inicio"><header><a class="brand" href="#inicio"><svg width="47" height="50" viewBox="0 0 48 50" aria-hidden="true" fill="none" stroke="#996b2e" stroke-width="2"><path d="M5 34V23a19 19 0 0 1 38 0v11M24 12v23M16 21h16"/><path stroke="#102e43" d="M2 32q14 0 22 7 8-7 22-7M2 39q14 0 22 7 8-7 22-7"/></svg><span>Nova Reforma<small>Protestante</small></span></a>
-<nav><a href="#manifesto">Manifesto</a><a href="#cursos">Cursos</a><a href="#leituras">Artigos</a><a href="#videos">Vídeos</a><a href="#autor">José Domingos</a></nav></header>
+<nav><a href="#manifesto">Manifesto</a><a href="#cursos">Cursos</a><a href="#livros">Livros</a><a href="#leituras">Artigos</a><a href="#videos">Vídeos</a><a href="#autor">José Domingos</a></nav></header>
 <main><section class="hero"><div><div class="eyebrow">Fé cristã e vida cotidiana</div>
 <h1>O Reino de Deus<br><em>aqui e agora.</em></h1>
 <p>O que muda quando o medo deixa de guiar nossas escolhas? José Domingos aproxima a Bíblia, a neurociência e o desenvolvimento pessoal para explorar essa pergunta.</p>
@@ -67,6 +81,38 @@
 <div id="catalogo"><a href="https://www.udemy.com/course/teologia-no-desenvolvimento-pessoal/?referralCode=5D74743DC37D57CAAC90">Teologia no Desenvolvimento Pessoal ↗</a>
 <a href="https://www.udemy.com/course/estoicismo-na-pratica-para-pessoas-comuns/?referralCode=4CACB3A151F3AD034CE1">Estoicismo na Prática para Pessoas Comuns ↗</a></div>
 <script src="cursos.js"></script>
+</section>
+<section id="livros" aria-labelledby="titulo-livros">
+<div class="eyebrow">José Domingos na Amazon</div>
+<h2 id="titulo-livros">Nossa biblioteca</h2>
+<p>Livros que aproximam fé, filosofia, autoconhecimento e desenvolvimento pessoal.</p>
+<div class="obras">
+<article>
+<img src="livro-medo.jpg" alt="" loading="lazy">
+<h3>O medo por trás do seu sucesso</h3>
+<p>Quanto da sua busca por resultados vem do medo de fracassar ou de decepcionar alguém?</p>
+<a class="btn" href="https://www.amazon.com.br/dp/B0HX1RKBZ4" target="_blank" rel="noopener" aria-label="Ver na Amazon — O medo por trás do seu sucesso">Ver na Amazon <span aria-hidden="true">↗</span></a>
+</article>
+<article>
+<img src="livro-estoicismo.jpg" alt="" loading="lazy">
+<h3>Estoicismo na Prática</h3>
+<p>Como aplicar a sabedoria estoica aos imprevistos, às cobranças e às escolhas do dia a dia.</p>
+<a class="btn" href="https://www.amazon.com.br/dp/B0FKDPWDWV" target="_blank" rel="noopener" aria-label="Ver na Amazon — Estoicismo na Prática">Ver na Amazon <span aria-hidden="true">↗</span></a>
+</article>
+<article>
+<img src="livro-desenvolvimento.jpg" alt="" loading="lazy">
+<h3>Desenvolvimento Pessoal com Teologia, Volume 1</h3>
+<p>Por que é tão difícil mudar, mesmo quando sabemos o que fazer? Uma reflexão à luz da fé cristã.</p>
+<a class="btn" href="https://www.amazon.com.br/dp/B0HL5L5PMD" target="_blank" rel="noopener" aria-label="Ver na Amazon — Desenvolvimento Pessoal com Teologia, Volume 1">Ver na Amazon <span aria-hidden="true">↗</span></a>
+</article>
+<article>
+<img src="livro-teologia.jpg" alt="" loading="lazy">
+<h3>Teologia Sistemática da Nova Reforma Protestante</h3>
+<p>Os fundamentos da Nova Reforma e a relação entre o Reino de Deus e a vida cotidiana.</p>
+<a class="btn" href="https://www.amazon.com.br/dp/B0F9TZ15YF" target="_blank" rel="noopener" aria-label="Ver na Amazon — Teologia Sistemática da Nova Reforma Protestante">Ver na Amazon <span aria-hidden="true">↗</span></a>
+</article>
+</div>
+<div class="autor-amazon"><a class="btn" href="https://www.amazon.com.br/stores/JOS%C3%89-DOMINGOS-MARTINS-DA-TRINDADE/author/B0DLZHWR38?ref=ap_rdr&amp;shoppingPortalEnabled=true" target="_blank" rel="noopener">Conheça todas as obras de José Domingos <span aria-hidden="true">→</span></a></div>
 </section>
 <div class="dark"><section id="leituras"><div class="label">Artigos</div><h2>Nosso ecossistema de blogs</h2>
 <p class="intro">Três espaços de conhecimento, uma mesma busca pela transformação humana. Explore nossos conteúdos sobre fé, filosofia, espiritualidade e desenvolvimento pessoal.</p>
