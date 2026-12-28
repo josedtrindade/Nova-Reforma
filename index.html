@@ -63,6 +63,8 @@
 .autor-amazon .btn{font-size:16px;line-height:1.4}
 @media(max-width:960px){.obras{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.obras{grid-template-columns:1fr}}
+footer{flex-wrap:wrap}footer a[href^="mailto:"]{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){footer{flex-direction:column;align-items:flex-start;gap:13px}}
 </style></head>
 <body id="inicio"><header><a class="brand" href="#inicio"><svg width="47" height="50" viewBox="0 0 48 50" aria-hidden="true" fill="none" stroke="#996b2e" stroke-width="2"><path d="M5 34V23a19 19 0 0 1 38 0v11M24 12v23M16 21h16"/><path stroke="#102e43" d="M2 32q14 0 22 7 8-7 22-7M2 39q14 0 22 7 8-7 22-7"/></svg><span>Nova Reforma<small>Protestante</small></span></a>
 <nav><a href="#manifesto">Manifesto</a><a href="#cursos">Cursos</a><a href="#livros">Livros</a><a href="#leituras">Artigos</a><a href="#videos">Vídeos</a><a href="#autor">José Domingos</a></nav></header>
@@ -170,8 +172,8 @@
 <details><summary>Corpo Glorioso</summary><p>Visão espiritual integrada com o corpo físico como veículo do propósito divino.</p></details>
 <details><summary>Chamado aos Desigrejados</summary><p>Acolher os que buscam fé sem estruturas religiosas obsoletas.</p></details>
 <details><summary>Movimento Global</summary><p>Conectar mentes e corações além de fronteiras religiosas ou culturais.</p></details></div></section>
-<section class="split" id="autor"><div><div class="eyebrow">O autor</div><h2>José Domingos</h2></div><div><p>Em Imperatriz, no Maranhão, José Domingos cresceu na tradição católica, passou pelo ateísmo e se tornou protestante em 2007. Hoje, o teólogo e escritor investiga como a fé transforma o jeito de pensar, agir e se relacionar.</p><a class="link" href="/sobre">Conhecer a trajetória de José ↗</a></div></section></main>
-<div class="dark"><footer><span>Nova Reforma Protestante</span><a href="#inicio">Voltar ao início ↑</a></footer></div><script>
+<section class="split" id="autor"><div><div class="eyebrow">O autor</div><h2>José Domingos</h2><img src="/jose-domingos.webp" alt="José Domingos, teólogo e escritor" width="180" height="180" style="display:block;max-width:100%;height:auto;border-radius:7px" loading="lazy"></div><div><p>Em Imperatriz, no Maranhão, José Domingos cresceu na tradição católica, passou pelo ateísmo e se tornou protestante em 2007. Hoje, o teólogo e escritor investiga como a fé transforma o jeito de pensar, agir e se relacionar.</p><a class="link" href="/sobre">Conhecer a trajetória de José ↗</a></div></section></main>
+<div class="dark"><footer><span>Nova Reforma Protestante</span><span>Contato: <a href="mailto:exateus@exateus.com.br">exateus@exateus.com.br</a></span><a href="#inicio">Voltar ao início ↑</a></footer></div><script>
 (() => {
   const cards = document.querySelectorAll('#leituras [data-blog]');
   const dateFormat = new Intl.DateTimeFormat('pt-BR', {day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
