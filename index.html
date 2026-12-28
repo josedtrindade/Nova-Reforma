@@ -17,9 +17,29 @@
 .grid .blog-home{margin-top:auto;align-self:flex-start;border:1px solid #dbb776;border-radius:5px;color:#ffdc98;display:inline-flex;align-items:center;gap:15px;padding:13px 17px;font:600 14px Arial,sans-serif}
 .grid .blog-home:hover,.grid .blog-home:focus-visible{background:#ffdc98;color:#102e43}
 @media(max-width:800px){.grid article p{min-height:0}.grid{gap:36px}}
+#videos{border-bottom:1px solid #c9c6b8}
+#videos h2{margin-bottom:18px}
+#videos>p{max-width:710px;margin-bottom:32px;font-size:19px}
+#videos article{padding:0;border:0}
+#videos article h3{color:#865923;font:700 13px/1.4 Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase;margin-bottom:15px}
+.watch{display:block;position:relative;border-radius:6px;overflow:hidden;background:#102e43;aspect-ratio:16/9}
+.watch img{display:block;width:100%;height:100%;object-fit:cover}
+.watch span{position:absolute;bottom:9px;left:10px;background:#102e43;color:white;padding:9px 12px;font:600 13px Arial,sans-serif;border-radius:4px}
+.watch:hover span,.watch:focus-visible span{background:#fff1ce;color:#102e43}
+#videos h4{margin:18px 0 24px}
+#videos .blog-home{color:#102e43;border-color:#a78245}
+#player{width:min(940px,96vw);padding:0;border:0;color:#fffaf0;background:#102e43;border-radius:8px}
+#player::backdrop{background:#06141feb}
+#player .row{padding:16px}
+#player h3{font:normal 20px/1.2 Georgia;margin:0}
+#player button{cursor:pointer;color:inherit;background:none;border:1px solid #e6bd71;border-radius:5px;padding:10px}
+#player iframe{border:0;display:block;width:100%;aspect-ratio:16/9}
+#player a{display:inline-block;padding:16px;color:#ffdc98;font:600 15px Arial,sans-serif}
+@media(min-width:801px) and (max-width:1000px){#videos article h3{min-height:2.8em}}
+@media(max-width:520px){nav{gap:14px;font-size:12px}.grid h4{font-size:21px}}
 </style></head>
 <body id="inicio"><header><a class="brand" href="#inicio"><svg width="47" height="50" viewBox="0 0 48 50" aria-hidden="true" fill="none" stroke="#996b2e" stroke-width="2"><path d="M5 34V23a19 19 0 0 1 38 0v11M24 12v23M16 21h16"/><path stroke="#102e43" d="M2 32q14 0 22 7 8-7 22-7M2 39q14 0 22 7 8-7 22-7"/></svg><span>Nova Reforma<small>Protestante</small></span></a>
-<nav><a href="#manifesto">Manifesto</a><a href="#leituras">Artigos</a><a href="#autor">José Domingos</a></nav></header>
+<nav><a href="#manifesto">Manifesto</a><a href="#leituras">Artigos</a><a href="#videos">Vídeos</a><a href="#autor">José Domingos</a></nav></header>
 <main><section class="hero"><div><div class="eyebrow">Fé cristã e vida cotidiana</div>
 <h1>O Reino de Deus<br><em>aqui e agora.</em></h1>
 <p>O que muda quando o medo deixa de guiar nossas escolhas? José Domingos aproxima a Bíblia, a neurociência e o desenvolvimento pessoal para explorar essa pergunta.</p>
@@ -47,6 +67,30 @@
 <a class="blog-home" href="https://triboestoica.com/" aria-label="Conheça o blog Tribo Estoica">Conheça o blog <span aria-hidden="true">↗</span></a>
 </article>
 </div></section></div>
+<section id="videos"><div class="eyebrow">Vídeos</div><h2>Nosso ecossistema no YouTube</h2>
+<p>Conheça nossos canais e acompanhe os vídeos mais recentes sobre fé, espiritualidade e filosofia.</p>
+<div class="grid"><article data-feed="nova-reforma" data-channel="UCIPrWphrkJSk6lIi8hlyn8w" data-video="fDnMjmE6GUU">
+<h3><a href="https://www.youtube.com/@exateus">Nova Reforma Protestante</a></h3>
+<a class="watch" href="https://www.youtube.com/watch?v=fDnMjmE6GUU" aria-label="Assistir agora — Joe Dispenza x Monges Cristãos: Quem Foi Mais Longe?"><img src="https://i.ytimg.com/vi/fDnMjmE6GUU/hqdefault.jpg" alt="" loading="lazy"><span>▶  Assistir agora</span></a>
+<h4>Joe Dispenza x Monges Cristãos: Quem Foi Mais Longe?</h4>
+<a class="blog-home" href="https://www.youtube.com/@exateus?sub_confirmation=1" aria-label="Inscreva-se no canal Nova Reforma Protestante">Inscreva-se <span aria-hidden="true">↗</span></a>
+</article>
+<article data-feed="cristao-holistico" data-channel="UCzKEuawuuWb3YnR4EjJlWKQ" data-video="UmeyzQpdMyA">
+<h3><a href="https://www.youtube.com/@cristaoholistico">Cristão Holístico</a></h3>
+<a class="watch" href="https://www.youtube.com/watch?v=UmeyzQpdMyA" aria-label="Assistir agora — Crer que já recebeu: é fé ou Lei da Atração? Marcos 11:24"><img src="https://i.ytimg.com/vi/UmeyzQpdMyA/hqdefault.jpg" alt="" loading="lazy"><span>▶  Assistir agora</span></a>
+<h4>Crer que já recebeu: é fé ou Lei da Atração? Marcos 11:24</h4>
+<a class="blog-home" href="https://www.youtube.com/@cristaoholistico?sub_confirmation=1" aria-label="Inscreva-se no canal Cristão Holístico">Inscreva-se <span aria-hidden="true">↗</span></a>
+</article>
+<article data-feed="tribo-estoica" data-channel="UC81g2l__p7gUkONPQYVMqAQ" data-video="asXiVk5WbgM">
+<h3><a href="https://www.youtube.com/@triboestoica-p4l">Tribo Estoica</a></h3>
+<a class="watch" href="https://www.youtube.com/watch?v=asXiVk5WbgM" aria-label="Assistir agora — O que é uma pessoa estoica? Estoico também chora"><img src="https://i.ytimg.com/vi/asXiVk5WbgM/hqdefault.jpg" alt="" loading="lazy"><span>▶  Assistir agora</span></a>
+<h4>O que é uma pessoa estoica? Estoico também chora</h4>
+<a class="blog-home" href="https://www.youtube.com/@triboestoica-p4l?sub_confirmation=1" aria-label="Inscreva-se no canal Tribo Estoica">Inscreva-se <span aria-hidden="true">↗</span></a>
+</article>
+</div>
+<dialog id="player" aria-labelledby="video-title"><div><div class="row"><h3 id="video-title"></h3><button type="button">Fechar</button></div>
+<iframe title="Vídeo do YouTube" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<a target="_blank" rel="noopener">Abrir no YouTube ↗</a></div></dialog></section>
 <section id="manifesto" class="split"><div><div class="eyebrow">Manifesto de 2025</div><h2>Os oito pilares da Nova Reforma</h2><p>Um chamado para redescobrir o Reino de Deus no aqui e agora.</p><a class="link" href="/nova-reforma">Ler o texto original ↗</a></div>
 <div><details><summary>Espiritualidade Científica</summary><p>Integrar fé e ciência como expressões da mesma verdade divina.</p></details>
 <details><summary>Autonomia Espiritual</summary><p>Despertar a consciência individual sem depender do sistema religioso.</p></details>
@@ -99,5 +143,57 @@
   document.addEventListener('visibilitychange',update);
   window.addEventListener('pageshow',update);
   setInterval(update, 300000);
+})();
+</script><script>
+(() => {
+  const cards = document.querySelectorAll('#videos [data-channel]');
+  const dialog = document.querySelector('#player');
+  const frame = dialog.querySelector('iframe');
+  const close = () => dialog.close();
+  dialog.querySelector('button').onclick = close;
+  dialog.onclick = event => { if (event.target === dialog) close(); };
+  dialog.onclose = () => { frame.src = 'about:blank'; };
+  for (const card of cards) {
+    card.querySelector('.watch').onclick = event => {
+      if (!dialog.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      frame.title = dialog.querySelector('h3').textContent = card.querySelector('h4').textContent;
+      dialog.querySelector('a').href = event.currentTarget.href;
+      frame.src = 'https://www.youtube-nocookie.com/embed/'+card.dataset.video+'?autoplay=1&playsinline=1';
+      dialog.showModal();
+    };
+  }
+  async function refreshVideo(card) {
+    const abort = new AbortController();
+    const timer = setTimeout(()=>abort.abort(),12000);
+    try {
+      const res = await fetch('/canal/'+card.dataset.feed,{signal:abort.signal,credentials:'omit',cache:'no-cache'});
+      if (!res.ok) return;
+      const xml = new DOMParser().parseFromString(await res.text(),'application/xml');
+      const field = (el,tag) => el.getElementsByTagNameNS('*',tag)[0]?.textContent.trim();
+      const entry = Array.from(xml.getElementsByTagNameNS('*','entry')).find(e=>field(e,'channelId')===card.dataset.channel);
+      if (!entry) return;
+      const id = field(entry,'videoId'), title = field(entry,'title');
+      if (!id || !/^[a-zA-Z0-9_-]{11}$/.test(id) || !title) return;
+      card.dataset.video = id;
+      card.querySelector('h4').textContent = title;
+      const link = card.querySelector('.watch');
+      link.href = 'https://www.youtube.com/watch?v='+id;
+      link.setAttribute('aria-label','Assistir agora — '+title);
+      link.querySelector('img').src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';
+      card.dataset.loaded = 'true';
+    } catch { /* Em caso de falha, mantém o vídeo disponível. */ }
+    finally {clearTimeout(timer);}
+  }
+  let lastCheck = 0;
+  function checkChannels(){
+    if (document.hidden || Date.now()-lastCheck<300000) return;
+    lastCheck=Date.now();
+    cards.forEach(refreshVideo);
+  }
+  checkChannels();
+  setInterval(checkChannels,300000);
+  document.addEventListener('visibilitychange',checkChannels);
+  window.addEventListener('pageshow',checkChannels);
 })();
 </script></body></html>
